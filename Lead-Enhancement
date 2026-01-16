@@ -1,0 +1,7 @@
+💾 Code Files (Copy to Your Project)
+
+01-bulk-enrichment-schema.sql - Database
+02-input-handler.ts - Input parsing
+03-job-processor-final.ts - Processing engine
+04-bulk-import-api-route-final.ts - API routes
+package.json - Dependencies
